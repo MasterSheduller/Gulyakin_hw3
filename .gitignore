@@ -1,0 +1,11 @@
+data/
+models/
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+reports/figures/*.json
+reports/figures/*.txt
+submission*.csv
+.env
+kaggle.json

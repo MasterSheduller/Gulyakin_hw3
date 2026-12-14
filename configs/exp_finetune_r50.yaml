@@ -1,0 +1,27 @@
+seed: 42
+data:
+  root: data
+  train_dir: train/train
+  test_dir: test/testset
+  sample_submission: sample_submission.csv
+  val_size: 0.15
+  img_size: 224
+  num_workers: 4
+model:
+  name: resnet50
+  pretrained: true
+  dropout: 0.2
+train:
+  epochs_head: 2
+  epochs_ft: 10
+  batch_size: 64
+  lr_head: 1.0e-3
+  lr_ft: 1.0e-4
+  weight_decay: 1.0e-4
+  optimizer: adamw
+  scheduler: cosine
+  label_smoothing: 0.1
+  amp: true
+paths:
+  weights: models/finetune_r50.pt
+  history: reports/figures/finetune_r50_history.json
