@@ -40,4 +40,4 @@ Fine-tune всей сети даёт 0.9513 — превышает порог 0.
 Команда: kaggle competitions submit mipt-dafe-ml-2026-simpsons -f submission.csv -m "resnet50_ft_final_val9513"
 Submission ref: 59882411
 Public score: 0.90000
-Веса: models/final.pt
+Веса: https://github.com/MasterSheduller/Gulyakin_hw3/releases/download/v1.0/final.pt
